@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dicionário Online de Inglês</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>
+            <img src="dictionary.png" alt="Logo">
+            Dicionário Online
+        </h1>
+    </header>
+
+    <main class="container">
+
+        <section class="search-container">
+
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    id="wordInput" 
+                    placeholder="Digite uma palavra em inglês..."
+                >
+
+                <button onclick="buscarPalavra()">
+                    Buscar
+                </button>
+            </div>
+
+            <div id="resultContainer" class="result-container">
+
+                <div class="default-message">
+                    <h2>Pesquise uma palavra</h2>
+                    <p>Veja tradução, significado, fonética e muito mais.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="list-up">
+            <h2>🔥 Palavras em Alta</h2>
+
+            <div class="trending-words" id="trendingWords"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Projeto acadêmico de Engenharia de Software © 2026
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
